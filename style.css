@@ -328,3 +328,5 @@ h2,.section-head h2,.split-head h2,.cta-band h2{font-size:24px;line-height:1.25;
 @media(min-width:640px){h2,.section-head h2,.split-head h2,.cta-band h2{font-size:28px}.d-main h2{font-size:24px}.section{padding-block:40px}}
 @media(min-width:960px){h2,.section-head h2,.split-head h2,.cta-band h2{font-size:30px}.d-main h2{font-size:26px}.section{padding-block:48px}}
 .f-links{display:flex;flex-wrap:wrap;gap:6px 20px}
+.f-dl-hours{grid-template-columns:72px minmax(0,1fr)}
+.f-dl-hours dd{white-space:nowrap}
